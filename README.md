@@ -145,7 +145,7 @@ test/        단위 테스트
 | [0003](docs/decisions/0003-no-fake-percentages.md) | 백분율 대신 응답 수를 표시한다 |
 | [0004](docs/decisions/0004-scores-not-labels.md) | 엔진에는 유형 라벨 대신 축 점수를 전달한다 |
 
-원본은 2026년 6–8월에 비공개 코드베이스에서 작성했다. 이 저장소는 해당 기능을 TypeScript 모듈로 재구성하고 테스트, 웹 데모, 분석 노트북을 추가한 것이며, 재구성 과정에는 AI 코딩 도구(Claude Code)를 함께 사용했다. 이력과 원본 대비 변경 사항은 [개발 이력](docs/HISTORY.md)에 정리했다.
+원본은 2026년 6–8월에 비공개 코드베이스에서 직접 작성했으며, 원본 소스(`mttiQuiz.js`, `mtti.js`)는 수정 없이 [legacy/](legacy)에 보관한다. 이 저장소는 해당 기능을 TypeScript 모듈로 재구성하고 테스트, 웹 데모, 분석 노트북을 추가한 것이며, 재구성 과정에는 AI 코딩 도구(Claude Code)를 함께 사용했다. 이력과 원본 대비 변경 사항은 [개발 이력](docs/HISTORY.md)에 정리했다.
 
 **관련 저장소** · [taste-vector-scoring](https://github.com/kxngv1n/taste-vector-scoring) (후보 선별) · [travel-route-repair](https://github.com/kxngv1n/travel-route-repair) (동선 보정) · [geo-zone-clustering](https://github.com/kxngv1n/geo-zone-clustering) (권역 생성)
 
