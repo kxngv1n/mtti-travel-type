@@ -1,0 +1,21 @@
+{
+  "name": "mtti-travel-type",
+  "version": "1.0.0",
+  "description": "A 20-item situational travel-type test (4 axes, 16 types) whose result feeds an itinerary engine as a taste vector.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kangbin Kim (https://github.com/kxngv1n)",
+  "engines": { "node": ">=22.18" },
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "serve": "python3 -m http.server -d docs 8000"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": ["personality-test", "travel", "personalization", "questionnaire"]
+}
